@@ -1,0 +1,12 @@
+﻿# Topología prevista
+Administración y Ventas conectan al switch multicapa.
+
+| Origen | Destino |
+|---|---|
+| R1 G0/0 | MLS G0/1 |
+| MLS Fa0/1 | PC-Admin Fa0 |
+| MLS Fa0/2 | PC-Ventas Fa0 |
+| MLS Fa0/24 | SW1 Fa0/24 (trunk) |
+| SW1 Fa0/1 | DHCP Fa0 |
+| SW1 Fa0/2 | DNS Fa0 |
+| SW1 Fa0/3 | PC-SRV Fa0 |
