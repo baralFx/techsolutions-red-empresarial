@@ -60,10 +60,15 @@ exit
 vlan 40
 name RRHH
 exit
-interface FastEthernet0/3
+interface FastEthernet0/4
 switchport mode access
 switchport access vlan 40
 no shutdown
+exit
+interface Vlan40
+ip address 192.168.40.1 255.255.255.0
+no shutdown
+ip helper-address 192.168.30.20
 exit
 end
 write memory

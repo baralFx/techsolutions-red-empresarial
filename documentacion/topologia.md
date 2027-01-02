@@ -14,4 +14,4 @@ Ventas conecta PC-Ventas a MLS Fa0/2 en VLAN 20.
 
 Los equipos de Servicios usan VLAN 30 en SW1 y llegan a su puerta de enlace mediante el trunk Fa0/24.
 
-RR. HH. conecta PC3 a MLS Fa0/3 en VLAN 40. Esta VLAN es local al MLS y no cruza el trunk.
+RR. HH. conecta PC3 a MLS Fa0/4 en VLAN 40. Esta VLAN es local al MLS y no cruza el trunk.
