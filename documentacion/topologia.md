@@ -1,5 +1,5 @@
 ﻿# Topología prevista
-Administración y Ventas conectan al switch multicapa.
+Administración conecta PC-Admin a MLS Fa0/1 en VLAN 10.
 
 | Origen | Destino |
 |---|---|
