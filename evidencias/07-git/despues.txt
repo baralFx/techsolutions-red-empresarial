@@ -1,0 +1,17 @@
+﻿* 29525e8 (HEAD -> docs/rebase-servicios) Explicar la salida de Servicios a través del trunk
+* 4c7c738 (main) Enlazar las verificaciones y el diagnóstico desde la portada
+*   1ae87f3 Resolver el conflicto de topología conservando Administración y Ventas
+|\  
+| * 29cfa13 (feature/documentacion-ventas) Precisar el acceso de Ventas y su VLAN
+* |   e2f6724 Integrar documentación de Administración con merge --no-ff
+|\ \  
+| |/  
+|/|   
+| * 5696045 (feature/documentacion-admin) Precisar el acceso de Administración y su VLAN
+|/  
+*   1e2eab2 Integrar la incidencia documentada de Ventas y su solución
+|\  
+| * 6e27658 (origin/bugfix/incidencia-ventas, bugfix/incidencia-ventas) Registrar diagnóstico, fallo de concesión y recuperación de Ventas
+| * 49ff363 Restaurar el relay de Vlan20 hacia 192.168.30.20
+| * 144380f Reproducir la incidencia retirando el relay DHCP de Ventas
+|/  

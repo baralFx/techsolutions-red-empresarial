@@ -1,0 +1,31 @@
+﻿UU documentacion/topologia.md
+diff --cc documentacion/topologia.md
+index 95c474d,5b04eb8..0000000
+--- a/documentacion/topologia.md
++++ b/documentacion/topologia.md
+@@@ -1,5 -1,5 +1,9 @@@
+  ﻿# Topología prevista
+++<<<<<<< HEAD
+ +Administración conecta PC-Admin a MLS Fa0/1 en VLAN 10.
+++=======
++ Ventas conecta PC-Ventas a MLS Fa0/2 en VLAN 20.
+++>>>>>>> feature/documentacion-ventas
+  
+  | Origen | Destino |
+  |---|---|
+# Topología prevista
+<<<<<<< HEAD
+Administración conecta PC-Admin a MLS Fa0/1 en VLAN 10.
+=======
+Ventas conecta PC-Ventas a MLS Fa0/2 en VLAN 20.
+>>>>>>> feature/documentacion-ventas
+
+| Origen | Destino |
+|---|---|
+| R1 G0/0 | MLS G0/1 |
+| MLS Fa0/1 | PC-Admin Fa0 |
+| MLS Fa0/2 | PC-Ventas Fa0 |
+| MLS Fa0/24 | SW1 Fa0/24 (trunk) |
+| SW1 Fa0/1 | DHCP Fa0 |
+| SW1 Fa0/2 | DNS Fa0 |
+| SW1 Fa0/3 | PC-SRV Fa0 |
