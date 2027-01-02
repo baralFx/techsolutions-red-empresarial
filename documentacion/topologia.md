@@ -1,5 +1,6 @@
 ﻿# Topología prevista
 Administración conecta PC-Admin a MLS Fa0/1 en VLAN 10.
+Ventas conecta PC-Ventas a MLS Fa0/2 en VLAN 20.
 
 | Origen | Destino |
 |---|---|
