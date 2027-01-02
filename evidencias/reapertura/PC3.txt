@@ -1,0 +1,138 @@
+Cisco Packet Tracer PC Command Line 1.0
+C:\>ipconfig
+
+FastEthernet0 Connection:(default port)
+
+   Connection-specific DNS Suffix..:
+   Link-local IPv6 Address.........: FE80::201:C9FF:FE5E:9884
+   IPv6 Address....................: ::
+   IPv4 Address....................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+
+Bluetooth Connection:
+
+   Connection-specific DNS Suffix..:
+   Link-local IPv6 Address.........: ::
+   IPv6 Address....................: ::
+   IPv4 Address....................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+
+C:\>ipconfig
+
+FastEthernet0 Connection:(default port)
+
+   Connection-specific DNS Suffix..:
+   Link-local IPv6 Address.........: FE80::201:C9FF:FE5E:9884
+   IPv6 Address....................: ::
+   IPv4 Address....................: 192.168.40.100
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: ::
+                                     192.168.40.1
+
+Bluetooth Connection:
+
+   Connection-specific DNS Suffix..:
+   Link-local IPv6 Address.........: ::
+   IPv6 Address....................: ::
+   IPv4 Address....................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+
+C:\>ipconfig
+
+FastEthernet0 Connection:(default port)
+
+   Connection-specific DNS Suffix..:
+   Link-local IPv6 Address.........: FE80::201:C9FF:FE5E:9884
+   IPv6 Address....................: ::
+   IPv4 Address....................: 192.168.40.100
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: ::
+                                     192.168.40.1
+
+Bluetooth Connection:
+
+   Connection-specific DNS Suffix..:
+   Link-local IPv6 Address.........: ::
+   IPv6 Address....................: ::
+   IPv4 Address....................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+
+C:\>ping 192.168.30.10
+
+Pinging 192.168.30.10 with 32 bytes of data:
+
+Reply from 192.168.30.10: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.10: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.10: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.10: bytes=32 time<1ms TTL=127
+
+Ping statistics for 192.168.30.10:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\>ping 192.168.30.20
+
+Pinging 192.168.30.20 with 32 bytes of data:
+
+Reply from 192.168.30.20: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.20: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.20: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.20: bytes=32 time<1ms TTL=127
+
+Ping statistics for 192.168.30.20:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\>ping empresa.local
+
+Pinging 192.168.30.10 with 32 bytes of data:
+
+Reply from 192.168.30.10: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.10: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.10: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.10: bytes=32 time<1ms TTL=127
+
+Ping statistics for 192.168.30.10:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\>ping dhcp.local
+
+Pinging 192.168.30.20 with 32 bytes of data:
+
+Reply from 192.168.30.20: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.20: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.20: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.20: bytes=32 time<1ms TTL=127
+
+Ping statistics for 192.168.30.20:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\>ping 192.168.30.100
+
+Pinging 192.168.30.100 with 32 bytes of data:
+
+Reply from 192.168.30.100: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.100: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.100: bytes=32 time<1ms TTL=127
+Reply from 192.168.30.100: bytes=32 time=7ms TTL=127
+
+Ping statistics for 192.168.30.100:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 7ms, Average = 1ms
+
+C:\>

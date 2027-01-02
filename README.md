@@ -1,10 +1,10 @@
-﻿# TechSolutions · Red empresarial
+# TechSolutions · Red empresarial
 
 [Descargar la simulación de entrega](packet-tracer/TechSolutions_MorenoHolgado_Diego.pkt) · [Pruebas finales](evidencias/final) · [Historial de PR](https://github.com/baralFx/techsolutions-red-empresarial/pulls?q=is%3Apr+is%3Amerged)
 
-Abrir en Cisco Packet Tracer 9.0.0 y esperar a que converjan STP y OSPF. La captura usa el nombre del archivo de trabajo. El archivo de entrega es la copia guardada después de recuperar la vecindad FULL.
+Abrir en Cisco Packet Tracer 9.0.0 y esperar a que converjan STP y OSPF. Tras abrir el archivo, esperar a que los cuatro clientes tengan IPv4 antes de probar los nombres. [Verificación tras la reapertura](evidencias/reapertura/README.md).
 
-![Topología final](evidencias/final/final-topologia.png)
+![Topología final](evidencias/reapertura/check-topologia.png)
 
 ## Reconstrucción por fases
 
@@ -24,3 +24,9 @@ Las [copias IOS](configuraciones) se aplican desde la CLI de cada equipo. Git co
 En MLS ejecutar `show vlan brief`, `show interfaces trunk`, `show ip interface brief` y `show ip protocols`. En MLS y R1 consultar `show ip ospf neighbor` y `show ip route`. R1 debe aprender las cuatro redes por 10.0.0.1.
 
 En cada cliente ejecutar `ipconfig` y hacer ping a 192.168.30.10, 192.168.30.20, empresa.local, dhcp.local y un cliente de otra VLAN. Las concesiones pueden variar. Las [capturas](evidencias) conservan los resultados observados.
+
+## Evidencias de GitHub
+
+[PR fusionadas](evidencias/07-git/pulls.png) · [Ramas](evidencias/07-git/branches.png) · [Historial](evidencias/07-git/commits.png)
+
+Ejecutar `python -m unittest discover -s pruebas -v` para revisar VLAN, trunk, SVI, relay, OSPF, RR. HH. y las transcripciones guardadas. Estas pruebas leen archivos. Para verificar la red en vivo hay que repetir las comprobaciones en Packet Tracer.
