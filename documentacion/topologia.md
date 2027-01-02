@@ -1,5 +1,5 @@
 ﻿# Topología prevista
-Administración y Ventas conectan al switch multicapa.
+Ventas conecta PC-Ventas a MLS Fa0/2 en VLAN 20.
 
 | Origen | Destino |
 |---|---|
