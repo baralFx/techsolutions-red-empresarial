@@ -2,7 +2,6 @@ enable
 configure terminal
 hostname MLS
 ip routing
-hostname MLS
 vlan 10
 name ADMIN
 exit
@@ -56,6 +55,21 @@ network 192.168.20.0 0.0.0.255 area 0
 passive-interface Vlan20
 network 192.168.30.0 0.0.0.255 area 0
 passive-interface Vlan30
+passive-interface Vlan40
+network 192.168.40.0 0.0.0.255 area 0
+exit
+vlan 40
+name RRHH
+exit
+interface FastEthernet0/4
+switchport mode access
+switchport access vlan 40
+no shutdown
+exit
+interface Vlan40
+ip address 192.168.40.1 255.255.255.0
+no shutdown
+ip helper-address 192.168.30.20
 exit
 end
 write memory
