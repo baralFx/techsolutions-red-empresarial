@@ -1,0 +1,12 @@
+﻿diff --git a/configuraciones/MLS.txt b/configuraciones/MLS.txt
+index 1de5f10..92bd9f1 100644
+--- a/configuraciones/MLS.txt
++++ b/configuraciones/MLS.txt
+@@ -36,7 +36,6 @@ exit
+ interface Vlan20
+ ip address 192.168.20.1 255.255.255.0
+ no shutdown
+-ip helper-address 192.168.30.20
+ exit
+ interface Vlan30
+ ip address 192.168.30.1 255.255.255.0
