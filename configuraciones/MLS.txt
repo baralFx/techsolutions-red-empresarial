@@ -57,5 +57,13 @@ passive-interface Vlan20
 network 192.168.30.0 0.0.0.255 area 0
 passive-interface Vlan30
 exit
+vlan 40
+name RRHH
+exit
+interface FastEthernet0/3
+switchport mode access
+switchport access vlan 40
+no shutdown
+exit
 end
 write memory
