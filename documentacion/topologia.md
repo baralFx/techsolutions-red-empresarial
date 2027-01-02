@@ -11,3 +11,5 @@ Ventas conecta PC-Ventas a MLS Fa0/2 en VLAN 20.
 | SW1 Fa0/1 | DHCP Fa0 |
 | SW1 Fa0/2 | DNS Fa0 |
 | SW1 Fa0/3 | PC-SRV Fa0 |
+
+Los equipos de Servicios usan VLAN 30 en SW1 y llegan a su puerta de enlace mediante el trunk Fa0/24.
